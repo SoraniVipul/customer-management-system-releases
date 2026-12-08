@@ -1,7 +1,7 @@
 {
   "format": "cms-template-catalog",
   "formatVersion": 1,
-  "updatedAt": "2026-12-08T17:33:37.901Z",
+  "updatedAt": "2026-12-08T18:35:54.428Z",
   "templates": [
     {
       "type": "card",
@@ -243,6 +243,22 @@
       "size": 270190,
       "sha256": "392b53cb78bb95a85672dd978f28ab8a87b2d289d5c5c54983577b8b281ccff1",
       "updatedAt": "2026-11-13T09:35:17.817Z"
+    },
+    {
+      "type": "document",
+      "key": "ayushman-card-pm-jay-card",
+      "name": "Ayushman Card (PM Jay Card)",
+      "version": 1,
+      "changelog": "",
+      "minAppVersion": "1.0.27",
+      "documentMaster": "Ayushman Card (PM Jay Card)",
+      "states": [
+        "Gujarat"
+      ],
+      "file": "document/ayushman-card-pm-jay-card-119366-v1.json",
+      "size": 2567,
+      "sha256": "f4fa8bb2d274ab01caf96e5765ad7951409ebc0584d047a5af5c82d7babaa1c8",
+      "updatedAt": "2026-12-08T18:35:54.428Z"
     },
     {
       "type": "document",
