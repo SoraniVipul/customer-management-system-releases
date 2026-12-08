@@ -1,19 +1,46 @@
 {
   "format": "cms-template-catalog",
   "formatVersion": 1,
-  "updatedAt": "2026-11-18T05:21:17.314Z",
+  "updatedAt": "2026-12-08T17:31:59.844Z",
   "templates": [
+    {
+      "type": "card",
+      "key": "PM Jay Card",
+      "name": "(Ayushman) PM Jay Card",
+      "version": 5,
+      "changelog": "",
+      "minAppVersion": "1.0.27",
+      "file": "card/pm-jay-card-c5b810-v5.json",
+      "size": 116907,
+      "sha256": "2410bc82bf7ab90455ab1b30164f67f02e1650bc7ae1a58ec20bb2693849f101",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
+    },
+    {
+      "type": "card",
+      "key": "PM Jay Card-copy",
+      "name": "(Ayushman) PM Jay Card V2",
+      "version": 13,
+      "changelog": "",
+      "minAppVersion": "1.0.27",
+      "states": [
+        "Gujarat"
+      ],
+      "file": "card/pm-jay-card-copy-c91e19-v13.json",
+      "size": 462780,
+      "sha256": "91577fa07ef5bc7b0d9e8fef583474aa6a307bd8addd57adc70b27a2b1e8a99a",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
+    },
     {
       "type": "card",
       "key": "aadhaar-eaadhaar-pdf",
       "name": "Aadhaar Card V1",
-      "version": 45,
+      "version": 47,
       "changelog": "",
-      "minAppVersion": "1.0.25",
-      "file": "card/aadhaar-eaadhaar-pdf-89d92d-v45.json",
-      "size": 187176,
-      "sha256": "39cd8e1994f434090349e18baf6590a50afac37f965bc2b54059672a3657ba7a",
-      "updatedAt": "2026-11-18T05:21:17.314Z"
+      "minAppVersion": "1.0.27",
+      "file": "card/aadhaar-eaadhaar-pdf-89d92d-v47.json",
+      "size": 187254,
+      "sha256": "b07f4e3175f9f08bb801a74f376645d101ddbc3bf12ef4d34ab02a5d82972a27",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
     },
     {
       "type": "card",
@@ -96,14 +123,14 @@
     {
       "type": "card",
       "key": "Election Card",
-      "name": "Epic Card",
-      "version": 1,
+      "name": "Epic Card (Election Card)",
+      "version": 2,
       "changelog": "",
-      "minAppVersion": null,
-      "file": "card/election-card-ecae2a-v1.json",
-      "size": 1912,
-      "sha256": "f46727137a335207397e112821fdafe53101551b8cdbec5ba4e354ac9ed5cb33",
-      "updatedAt": "2026-10-27T19:51:18.273Z"
+      "minAppVersion": "1.0.27",
+      "file": "card/election-card-ecae2a-v2.json",
+      "size": 1928,
+      "sha256": "a400ccdaf275b38758a9ef729fab5e9185d1f68f1e4db41f72f3a8847d1aefb8",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
     },
     {
       "type": "card",
@@ -121,13 +148,13 @@
       "type": "card",
       "key": "template-1793131216306",
       "name": "Instant Pan",
-      "version": 1,
+      "version": 2,
       "changelog": "",
-      "minAppVersion": "1.0.22",
-      "file": "card/template-1793131216306-a94325-v1.json",
-      "size": 1303,
-      "sha256": "6f00958c312d1f70a73f6e1a52b5de42ac47b22cb926b9b35b595aa1ec4f59ba",
-      "updatedAt": "2026-10-27T20:42:01.368Z"
+      "minAppVersion": "1.0.27",
+      "file": "card/template-1793131216306-a94325-v2.json",
+      "size": 1391,
+      "sha256": "7d2ebf3b73dda6b3d9edbfd8505d2e15c6030f1f34b23517f64f9ddb842336e5",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
     },
     {
       "type": "card",
@@ -167,18 +194,6 @@
     },
     {
       "type": "card",
-      "key": "PM Jay Card",
-      "name": "PM Jay Card",
-      "version": 1,
-      "changelog": "",
-      "minAppVersion": null,
-      "file": "card/pm-jay-card-c5b810-v1.json",
-      "size": 1889,
-      "sha256": "556449382c4ec25b92264b90bfd457ee98a3a8743a7bf62f25b1804515e38478",
-      "updatedAt": "2026-10-27T19:51:18.273Z"
-    },
-    {
-      "type": "card",
       "key": "template-1793133019609",
       "name": "RC Card - GJ",
       "version": 1,
@@ -196,13 +211,13 @@
       "type": "card",
       "key": "template-1791311853846",
       "name": "Smart Color Adhar",
-      "version": 43,
+      "version": 44,
       "changelog": "",
-      "minAppVersion": "1.0.25",
-      "file": "card/template-1791311853846-42a972-v43.json",
-      "size": 293111,
-      "sha256": "5316a44fc9330455aaed49199b9f0983162ba38adb199f775664d2ae63ad9573",
-      "updatedAt": "2026-11-13T09:36:08.713Z"
+      "minAppVersion": "1.0.27",
+      "file": "card/template-1791311853846-42a972-v44.json",
+      "size": 293187,
+      "sha256": "47835c92c33302fdec8ab01ffcc4f323608fefbffc6885cc00129c3a39d2afbb",
+      "updatedAt": "2026-12-08T17:31:59.844Z"
     },
     {
       "type": "card",
