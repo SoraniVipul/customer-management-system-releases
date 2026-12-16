@@ -1,7 +1,7 @@
 {
   "format": "cms-template-catalog",
   "formatVersion": 1,
-  "updatedAt": "2026-12-08T18:35:54.428Z",
+  "updatedAt": "2026-12-16T09:23:05.616Z",
   "templates": [
     {
       "type": "card",
@@ -272,6 +272,30 @@
       "size": 1818,
       "sha256": "c0e77c72f0d1623adaac3fc59b20f47373fbd9ea5d558237bcf37c379d9a139b",
       "updatedAt": "2026-10-14T05:40:39.308Z"
+    },
+    {
+      "type": "form",
+      "key": "adhar-address-update",
+      "name": "Adhar Address Update",
+      "version": 1,
+      "changelog": "",
+      "minAppVersion": "1.0.27",
+      "file": "form/adhar-address-update-f4454d-v1.json",
+      "size": 1128616,
+      "sha256": "6ee87be36b76ed859b7611ac10b6e6671c01d11e63c33ce2c68f249bce471473",
+      "updatedAt": "2026-12-16T09:23:05.616Z"
+    },
+    {
+      "type": "form",
+      "key": "pan-new-form-93",
+      "name": "PAN (NEW) Form 93",
+      "version": 1,
+      "changelog": "",
+      "minAppVersion": "1.0.27",
+      "file": "form/pan-new-form-93-7b0c3f-v1.json",
+      "size": 2300799,
+      "sha256": "572816bfbe2b126893fe13250ed5de21b31c97d7493700e9c666304007c4d092",
+      "updatedAt": "2026-12-16T09:23:05.616Z"
     },
     {
       "type": "greeting",
