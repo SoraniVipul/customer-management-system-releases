@@ -1,7 +1,7 @@
 {
   "format": "cms-template-catalog",
   "formatVersion": 1,
-  "updatedAt": "2026-12-16T09:23:05.616Z",
+  "updatedAt": "2026-12-30T08:04:29.313Z",
   "templates": [
     {
       "type": "card",
@@ -41,6 +41,30 @@
       "size": 187254,
       "sha256": "b07f4e3175f9f08bb801a74f376645d101ddbc3bf12ef4d34ab02a5d82972a27",
       "updatedAt": "2026-12-08T17:31:59.844Z"
+    },
+    {
+      "type": "card",
+      "key": "aadhaar-eaadhaar-pdf-copy",
+      "name": "Aadhaar Card V2 Eng Only",
+      "version": 3,
+      "changelog": "",
+      "minAppVersion": "1.0.25",
+      "file": "card/aadhaar-eaadhaar-pdf-copy-169b9f-v3.json",
+      "size": 189821,
+      "sha256": "a0a6790c573c1656ccfe723a9d7a8d36cc71ddbecf2c885499500791065f1940",
+      "updatedAt": "2026-12-30T08:04:29.313Z"
+    },
+    {
+      "type": "card",
+      "key": "aadhaar-eaadhaar-pdf-copy-copy",
+      "name": "Aadhaar Card V3 Note Without",
+      "version": 2,
+      "changelog": "",
+      "minAppVersion": "1.0.25",
+      "file": "card/aadhaar-eaadhaar-pdf-copy-copy-7c5902-v2.json",
+      "size": 189358,
+      "sha256": "2847187366565ec45d40acae5219512c74678cac7fa60d4bdec3c95c89cf7a82",
+      "updatedAt": "2026-12-30T08:04:29.313Z"
     },
     {
       "type": "card",
